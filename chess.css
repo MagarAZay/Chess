@@ -1,0 +1,85 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chessboard{
+border: 5px solid black;
+width:580px;
+height: 580px;
+display:flex;
+flex-wrap: wrap;}
+
+.chessboard div{
+width: 72.5px;
+height: 72.5px;
+width:calc(100/8);
+font-size: 58px;
+text-align:center;
+text-shadow:3px 2px White;
+cursor: pointer;
+}
+
+.W{
+    background-color: white;
+}
+
+.B{
+    background-color: brown;
+}
+
+.B-rook{background-image: url('pieces/black-rook.png');
+    background-size: cover;
+background-position: center;}
+
+.B-bishop{background-image: url('pieces/black-bishop.png');
+    background-size: cover;
+background-position: center;}
+
+.B-knight{background-image: url('pieces/black-night.png');
+    background-size: cover;
+background-position: center;}
+
+.B-King{background-image: url('pieces/black-king.png');
+    background-size: cover;
+background-position: center;}
+
+.B-queen{background-image: url('pieces/black-queen.png');
+    background-size: cover;
+background-position: center;}
+
+
+.B-pawn {background-image: url('pieces/black-pawn.png');
+background-position: center;
+background-size:cover;}
+
+.W_pawn {background-image: url('pieces/white-pawn.png');
+    background-position: center;
+    background-size:cover;}
+
+
+    .W_rook {background-image: url('pieces/white-rook.png');
+        background-position: center;
+        background-size:cover;}
+
+
+        .W_bishop {background-image: url('pieces/white-bishop.png');
+            background-position: center;
+            background-size:cover;}
+
+            .W_king {background-image: url('pieces/white-king.png');
+                background-position: center;
+                background-size:cover;}
+
+                .W_queen {background-image: url('pieces/white-queen.png');
+                    background-position: center;
+                    background-size:cover;}
+
+
+                    .W_knight {background-image: url('pieces/white-nightrd.png');
+                    background-size: cover;
+                background-position: center;}
+
+
+                
